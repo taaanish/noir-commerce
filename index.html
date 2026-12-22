@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOIR — a curated storefront for everyday essentials and considered design.">
+  <title>NOIR — Objects for Everyday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">
+    <p>Complimentary shipping on orders over ₹2,499 <span>✦</span> Thoughtfully selected. Made to last.</p>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="NOIR home">NOIR<span>.</span></a>
+
+    <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+    <label class="menu-button" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#story">Our story</a>
+      <a href="#journal">Journal</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-link search-link" href="#shop" aria-label="Browse products">⌕</a>
+      <a class="icon-link account-link" href="#footer" aria-label="Account">♙</a>
+      <a class="bag-link" href="#shop">Bag <span>02</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE EVERYDAY EDIT — VOL. 04</p>
+        <h1>Less, but<br><em>better.</em></h1>
+        <p class="hero-description">Considered pieces for the way you live. Discover objects that make everyday feel a little more intentional.</p>
+        <div class="hero-buttons">
+          <a class="button button-light" href="#shop">Explore collection <span>↗</span></a>
+          <a class="text-link" href="#story">Discover our approach <span>→</span></a>
+        </div>
+        <div class="hero-meta">
+          <span>01 / 03</span>
+          <span class="meta-rule"></span>
+          <span>CURATED FOR NOW</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image" role="img" aria-label="Minimalist interior with a sculptural chair and warm lighting"></div>
+        <div class="image-note"><span>01 — OBJECTS WITH INTENTION</span><span>SCROLL TO EXPLORE ↓</span></div>
+        <div class="hero-stamp">GOOD<br>THINGS<br>TAKE<br><i>FORM.</i></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Store benefits">
+      <div><span class="trust-icon">✳</span><p>Curated with care</p></div>
+      <div><span class="trust-icon">↗</span><p>Free shipping over ₹2,499</p></div>
+      <div><span class="trust-icon">◷</span><p>Easy 14-day returns</p></div>
+      <div><span class="trust-icon">♧</span><p>Better by design</p></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">A FEW GOOD THINGS</p><h2>Made for <em>living.</em></h2></div>
+        <a class="text-link" href="#collections">View all products <span>↗</span></a>
+      </div>
+      <div class="category-row" id="collections">
+        <a class="category-chip selected" href="#shop">All pieces <span>08</span></a>
+        <a class="category-chip" href="#shop">Objects <span>03</span></a>
+        <a class="category-chip" href="#shop">Accessories <span>02</span></a>
+        <a class="category-chip" href="#shop">Living <span>03</span></a>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image product-one">
+            <span class="product-tag">BESTSELLER</span>
+            <a class="quick-add" href="#newsletter">Quick add <span>＋</span></a>
+          </div>
+          <div class="product-info"><div><h3>Arc Table Lamp</h3><p>Soft light, solid form</p></div><strong>₹3,499</strong></div>
+          <div class="product-foot"><span>Matte charcoal</span><span class="swatches"><i></i><i></i></span></div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image product-two">
+            <span class="product-tag muted-tag">NEW ARRIVAL</span>
+            <a class="quick-add" href="#newsletter">Quick add <span>＋</span></a>
+          </div>
+          <div class="product-info"><div><h3>Form Ceramic Set</h3><p>Made for slow mornings</p></div><strong>₹1,899</strong></div>
+          <div class="product-foot"><span>Set of two</span><span class="swatches"><i></i><i></i></span></div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image product-three">
+            <a class="quick-add" href="#newsletter">Quick add <span>＋</span></a>
+          </div>
+          <div class="product-info"><div><h3>Everyday Tote</h3><p>Carry a little less</p></div><strong>₹1,299</strong></div>
+          <div class="product-foot"><span>Organic cotton</span><span class="swatches"><i></i><i></i></span></div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image product-four">
+            <span class="product-tag">LOW STOCK</span>
+            <a class="quick-add" href="#newsletter">Quick add <span>＋</span></a>
+          </div>
+          <div class="product-info"><div><h3>Contour Bottle</h3><p>Hydration, refined</p></div><strong>₹999</strong></div>
+          <div class="product-foot"><span>750 ml · Stainless steel</span><span class="swatches"><i></i><i></i></span></div>
+        </article>
+      </div>
+      <div class="center-action"><a class="button button-outline" href="#collections">Discover all pieces <span>↗</span></a></div>
+    </section>
+
+    <section class="editorial" id="story">
+      <div class="editorial-image" role="img" aria-label="Warm minimalist living space with natural materials"></div>
+      <div class="editorial-copy">
+        <p class="eyebrow">THE NOIR POINT OF VIEW</p>
+        <h2>Keep what<br>you <em>love.</em></h2>
+        <p>We believe the things around us should earn their place. That's why we look for thoughtful details, honest materials and designs that feel right today — and tomorrow.</p>
+        <a class="text-link" href="#journal">A little more about us <span>↗</span></a>
+        <span class="editorial-index">02 — OUR PHILOSOPHY</span>
+      </div>
+    </section>
+
+    <section class="quote-section" id="journal">
+      <p class="eyebrow">A NOTE TO SELF</p>
+      <blockquote>“Make room for<br>what <em>matters.</em>”</blockquote>
+      <p class="quote-caption">A simpler space. A clearer mind. A better everyday.</p>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div><p class="eyebrow">THE GOOD LIST</p><h2>A little note.<br><em>Now and then.</em></h2><p>New arrivals, considered ideas and 10% off your first order.</p></div>
+      <form class="newsletter-form" action="#" method="get">
+        <label for="email">YOUR EMAIL ADDRESS</label>
+        <div class="email-field"><input type="email" id="email" name="email" placeholder="you@example.com"><button type="submit" aria-label="Subscribe">↗</button></div>
+        <small>By subscribing, you agree to receive occasional updates from NOIR.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-top">
+      <div class="footer-brand"><a class="wordmark" href="#">NOIR<span>.</span></a><p>Objects for everyday.<br>Chosen with intention.</p></div>
+      <div class="footer-column"><h4>EXPLORE</h4><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#journal">Journal</a></div>
+      <div class="footer-column"><h4>HELP</h4><a href="#footer">Shipping & returns</a><a href="#footer">FAQs</a><a href="#footer">Contact</a><a href="#footer">Privacy policy</a></div>
+      <div class="footer-column social-column"><h4>FOLLOW ALONG</h4><a href="#footer">Instagram ↗</a><a href="#footer">Pinterest ↗</a><a href="#footer">YouTube ↗</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 NOIR STUDIO. STUDENT PROJECT.</span><span>MADE FOR THE EVERYDAY <b>✳</b></span><span>INDIA · IN ₹</span></div>
+  </footer>
+</body>
+</html>
